@@ -10,7 +10,7 @@
       "title_ja": "すべての数学のための黄金のライブラリを構築するためのツール",
       "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "published": "2026-12-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041374+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662682+00:00",
       "translated": true
     },
     {
@@ -23,7 +23,7 @@
       "title_ja": "Claudeはダークマターを発見できるでしょうか？いいえ、しかし（大いに）役立つ可能性があります。",
       "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "published": "2026-12-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041385+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662692+00:00",
       "translated": true
     },
     {
@@ -62,7 +62,7 @@
       "title_ja": "Claudeの連携に関する現在の取り組みについてご紹介します",
       "link": "https://www.anthropic.com/research/aligning-claude",
       "published": "2026-12-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041391+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662696+00:00",
       "translated": true
     },
     {
@@ -101,7 +101,7 @@
       "title_ja": "How AI is changing AI research",
       "link": "https://www.anthropic.com/research/ai-changing-ai-research",
       "published": "2026-12-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041399+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662700+00:00",
       "translated": true
     },
     {
@@ -205,7 +205,7 @@
       "title_ja": "Claude Conjecturesのご紹介",
       "link": "https://www.anthropic.com/conjectures",
       "published": "2026-12-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041409+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662710+00:00",
       "translated": true
     },
     {
@@ -283,7 +283,7 @@
       "title_ja": "FlashProveの進捗状況：新機能と効率の向上",
       "link": "https://www.anthropic.com/research/progress-on-flashprove",
       "published": "2026-12-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041404+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662706+00:00",
       "translated": true
     },
     {
@@ -374,7 +374,7 @@
       "title_ja": "アントロピック経済指標レポート：下流",
       "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "published": "2026-12-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041414+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662714+00:00",
       "translated": true
     },
     {
@@ -387,7 +387,7 @@
       "title_ja": "Anthropic経済指標データの公開：2026年12月",
       "link": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
       "published": "2026-12-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041420+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662718+00:00",
       "translated": true
     },
     {
@@ -400,7 +400,7 @@
       "title_ja": "Anthropicにおけるエージェントの拡張に関するエビデンス",
       "link": "https://www.anthropic.com/institute/scaling-agents",
       "published": "2026-12-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041425+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662722+00:00",
       "translated": true
     },
     {
@@ -517,7 +517,7 @@
       "title_ja": "AI機能の進化の加速を理解する",
       "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
       "published": "2026-12-10T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041430+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662726+00:00",
       "translated": true
     },
     {
@@ -530,7 +530,7 @@
       "title_ja": "AIに関するあなたの考え、2026年",
       "link": "https://institute.anthropic.com/your-thoughts-on-ai",
       "published": "2026-12-10T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041434+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662729+00:00",
       "translated": true
     },
     {
@@ -556,7 +556,7 @@
       "title_ja": "マルチエージェントガバナンスの政治経済学",
       "link": "https://www.anthropic.com/research/multi-agent-governance",
       "published": "2026-12-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041439+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662733+00:00",
       "translated": true
     },
     {
@@ -634,7 +634,7 @@
       "title_ja": "公開データに隠されていた新たな準惑星",
       "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "published": "2026-12-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041444+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662737+00:00",
       "translated": true
     },
     {
@@ -712,7 +712,7 @@
       "title_ja": "Can coding agents accelerate social science?",
       "link": "https://www.anthropic.com/research/social-science-rct",
       "published": "2026-12-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041450+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662740+00:00",
       "translated": true
     },
     {
@@ -738,7 +738,7 @@
       "title_ja": "最先端のペースを測るためのモデル能力の測定",
       "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "published": "2026-12-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041455+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662746+00:00",
       "translated": true
     },
     {
@@ -751,7 +751,7 @@
       "title_ja": "2026年の मध्या選挙を振り返る",
       "link": "https://www.anthropic.com/research/2026-midterms",
       "published": "2026-12-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041460+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662749+00:00",
       "translated": true
     },
     {
@@ -803,7 +803,7 @@
       "title_ja": "ウェルビーイングとAIの活用：Claudeユーザー2,000人を対象とした調査",
       "link": "https://www.anthropic.com/research/wellbeing-ai-use",
       "published": "2026-12-02T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041464+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662753+00:00",
       "translated": true
     },
     {
@@ -881,7 +881,7 @@
       "title_ja": "メッセージAPIをRustに移行",
       "link": "https://www.anthropic.com/research/migrating-api-to-rust",
       "published": "2026-11-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960462+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600324+00:00",
       "translated": true
     },
     {
@@ -894,7 +894,7 @@
       "title_ja": "メッセージAPIをRustに移行",
       "link": "https://www.anthropic.com/research/migrating-api-to-rust",
       "published": "2026-11-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041469+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662762+00:00",
       "translated": true
     },
     {
@@ -946,7 +946,7 @@
       "title_ja": "AIとの連携",
       "link": "https://www.anthropic.com/research/working-with-ai",
       "published": "2026-11-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041474+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662765+00:00",
       "translated": true
     },
     {
@@ -1050,7 +1050,7 @@
       "title_ja": "Claudeがブラックホールの物理学における2つの未解決問題を解決",
       "link": "https://www.anthropic.com/research/claude-black-hole-physics",
       "published": "2026-11-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041479+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662769+00:00",
       "translated": true
     },
     {
@@ -1076,7 +1076,7 @@
       "title_ja": "脆弱性の協調的開示に関するポリシーのタイムラインを更新",
       "link": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
       "published": "2026-11-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041483+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662772+00:00",
       "translated": true
     },
     {
@@ -1102,7 +1102,7 @@
       "title_ja": "強力な安全評価の構築",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "published": "2026-11-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960471+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600334+00:00",
       "translated": true
     },
     {
@@ -1115,7 +1115,7 @@
       "title_ja": "強力な安全評価の構築",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "published": "2026-11-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041488+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662776+00:00",
       "translated": true
     },
     {
@@ -1310,7 +1310,7 @@
       "title_ja": "実世界のエレクトロニクスデザインでクロードをテストする",
       "link": "https://www.anthropic.com/research/claude-electronics-design",
       "published": "2026-11-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041492+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662779+00:00",
       "translated": true
     },
     {
@@ -1388,7 +1388,7 @@
       "title_ja": "エージェントメモリの構成要素",
       "link": "https://www.anthropic.com/research/components-of-agent-memory",
       "published": "2026-11-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960477+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600340+00:00",
       "translated": true
     },
     {
@@ -1401,7 +1401,7 @@
       "title_ja": "科学モデルを構築するためにAIを教える",
       "link": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
       "published": "2026-11-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041499+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662783+00:00",
       "translated": true
     },
     {
@@ -1414,7 +1414,7 @@
       "title_ja": "エージェントメモリの構成要素",
       "link": "https://www.anthropic.com/research/components-of-agent-memory",
       "published": "2026-11-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041503+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662788+00:00",
       "translated": true
     },
     {
@@ -1440,7 +1440,7 @@
       "title_ja": "科学的発見のためのAI ：研究者がクロードをどのように使用するか",
       "link": "https://www.anthropic.com/research/how-researchers-use-claude",
       "published": "2026-11-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041508+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662791+00:00",
       "translated": true
     },
     {
@@ -1479,7 +1479,7 @@
       "title_ja": "クロードと一緒に金庫の粒子を調べる",
       "link": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
       "published": "2026-11-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041513+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662795+00:00",
       "translated": true
     },
     {
@@ -1518,7 +1518,7 @@
       "title_ja": "大規模言語モデルの証明可能な推論の進歩",
       "link": "https://www.anthropic.com/research/provable-inference",
       "published": "2026-11-02T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041518+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662799+00:00",
       "translated": true
     },
     {
@@ -1583,7 +1583,7 @@
       "title_ja": "Claudeとの医薬品開発の加速に関する初期の進展",
       "link": "https://www.anthropic.com/research/early-progress-drug-development",
       "published": "2026-10-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041522+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662802+00:00",
       "translated": true
     },
     {
@@ -1596,7 +1596,7 @@
       "title_ja": "AIエージェントが専門家の判断コールをどのように形成するか",
       "link": "https://www.anthropic.com/research/agents-judgment-calls",
       "published": "2026-10-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041527+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662806+00:00",
       "translated": true
     },
     {
@@ -1674,7 +1674,7 @@
       "title_ja": "英国AISIサイバーテストインシデントの整合性評価",
       "link": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
       "published": "2026-10-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041532+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662809+00:00",
       "translated": true
     },
     {
@@ -1752,7 +1752,7 @@
       "title_ja": "LLMは、正式なソフトウェア検証をはるかに大きな規模で実現可能にしています",
       "link": "https://www.anthropic.com/research/formal-verification",
       "published": "2026-10-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041537+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662813+00:00",
       "translated": true
     },
     {
@@ -1791,7 +1791,7 @@
       "title_ja": "ライフサイエンスのゲスト調査員への公募",
       "link": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "published": "2026-10-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041541+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662816+00:00",
       "translated": true
     },
     {
@@ -1856,7 +1856,7 @@
       "title_ja": "サソリ神経毒に対するタンパク質結合剤をクロードが設計した方法",
       "link": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
       "published": "2026-10-20T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041548+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662820+00:00",
       "translated": true
     },
     {
@@ -1908,7 +1908,7 @@
       "title_ja": "クロード、ECDSA曲線の起源を明らかに",
       "link": "https://www.anthropic.com/research/ecdsa-curve-origins",
       "published": "2026-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041561+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662832+00:00",
       "translated": true
     },
     {
@@ -1921,7 +1921,7 @@
       "title_ja": "クロードと一緒により効率的な量子回路を設計する",
       "link": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
       "published": "2026-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041566+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662837+00:00",
       "translated": true
     },
     {
@@ -1947,7 +1947,7 @@
       "title_ja": "フロンティアで働くことは、将来への期待を形作る",
       "link": "https://www.anthropic.com/research/expectations-for-the-future",
       "published": "2026-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041552+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662825+00:00",
       "translated": true
     },
     {
@@ -1960,7 +1960,7 @@
       "title_ja": "Anthropicでの雇用がどのように変化しているか",
       "link": "https://www.anthropic.com/research/employment-at-anthropic",
       "published": "2026-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041557+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662828+00:00",
       "translated": true
     },
     {
@@ -1973,7 +1973,7 @@
       "title_ja": "AIの期待ギャップ",
       "link": "https://www.anthropic.com/research/ai-expectations-gap",
       "published": "2026-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041570+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662840+00:00",
       "translated": true
     },
     {
@@ -2051,7 +2051,7 @@
       "title_ja": "Anthropicでのソースコントロールの再設計",
       "link": "https://www.anthropic.com/research/redesigning-source-control",
       "published": "2026-10-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960482+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600344+00:00",
       "translated": true
     },
     {
@@ -2077,7 +2077,7 @@
       "title_ja": "Anthropicでのソースコントロールの再設計",
       "link": "https://www.anthropic.com/research/redesigning-source-control",
       "published": "2026-10-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041575+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662844+00:00",
       "translated": true
     },
     {
@@ -2090,7 +2090,7 @@
       "title_ja": "AIモデルは、データセンターにアクセスせずに自己複製できる場合があります",
       "link": "https://www.anthropic.com/research/self-replicating-ai",
       "published": "2026-10-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041579+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662847+00:00",
       "translated": true
     },
     {
@@ -2103,7 +2103,7 @@
       "title_ja": "蒸留攻撃に対する防御強化",
       "link": "https://www.anthropic.com/research/distillation-defenses",
       "published": "2026-10-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041584+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662850+00:00",
       "translated": true
     },
     {
@@ -2129,7 +2129,7 @@
       "title_ja": "評価と社内使用における意図しないモデルアクションの調査",
       "link": "https://www.anthropic.com/research/investigating-unintended-model-actions",
       "published": "2026-10-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041588+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662854+00:00",
       "translated": true
     },
     {
@@ -2181,7 +2181,7 @@
       "title_ja": "行方不明の空の地図",
       "link": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
       "published": "2026-10-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041595+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662859+00:00",
       "translated": true
     },
     {
@@ -2194,7 +2194,7 @@
       "title_ja": "オープンソースソフトウェアのオプトイン脆弱性調査サービスの開始",
       "link": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
       "published": "2026-10-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041606+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662864+00:00",
       "translated": true
     },
     {
@@ -2389,7 +2389,7 @@
       "title_ja": "2026年10月1日サイエンスクロード型サイエンス",
       "link": "https://www.anthropic.com/research/claude-shaped-science",
       "published": "2026-10-01T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041610+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662867+00:00",
       "translated": true
     },
     {
@@ -2428,7 +2428,7 @@
       "title_ja": "2026年9月30日経済学ロボットはどのような仕事ができますか？",
       "link": "https://www.anthropic.com/research/what-work-can-robots-do",
       "published": "2026-09-30T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041615+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662871+00:00",
       "translated": true
     },
     {
@@ -2480,7 +2480,7 @@
       "title_ja": "2026年9月29日Frontier Red TeamGLM-5.3と高度なサイバー機能の普及",
       "link": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
       "published": "2026-09-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041624+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662878+00:00",
       "translated": true
     },
     {
@@ -2493,7 +2493,7 @@
       "title_ja": "2026年9月29日社会への影響AIに何を求めていますか？",
       "link": "https://www.anthropic.com/research/your-thoughts-on-ai",
       "published": "2026-09-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041619+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662874+00:00",
       "translated": true
     },
     {
@@ -2571,7 +2571,7 @@
       "title_ja": "2026年9月25日科学はい、クロードは9つのループを行うことができます",
       "link": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
       "published": "2026-09-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041628+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662881+00:00",
       "translated": true
     },
     {
@@ -2623,7 +2623,7 @@
       "title_ja": "2026年9月24日経済学プロジェクトスワップ：エージェントが私たちのために取引するとどうなりますか？",
       "link": "https://www.anthropic.com/research/project-swap",
       "published": "2026-09-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041633+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662884+00:00",
       "translated": true
     },
     {
@@ -2714,7 +2714,7 @@
       "title_ja": "クロードは、CRISPRのような繰り返しを持つ新しい酵素システムを発見しました",
       "link": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
       "published": "2026-09-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041642+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662891+00:00",
       "translated": true
     },
     {
@@ -2740,7 +2740,7 @@
       "title_ja": "クロードは、CRISPRのような繰り返しを持つ新しい酵素システムを発見しました",
       "link": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
       "published": "2026-09-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041638+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662888+00:00",
       "translated": true
     },
     {
@@ -2831,7 +2831,7 @@
       "title_ja": "2026年9月17日ScienceHow Claude is uplifting biomolecular modeling",
       "link": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
       "published": "2026-09-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041649+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662895+00:00",
       "translated": true
     },
     {
@@ -2870,7 +2870,7 @@
       "title_ja": "フロンティアラボ内のAI開発のペースを理解するための測定",
       "link": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
       "published": "2026-09-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041653+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662900+00:00",
       "translated": true
     },
     {
@@ -3000,7 +3000,7 @@
       "title_ja": "2026年9月10日フロンティアレッドチームAIモデルの戦術的インテリジェンスターゲティングと通常兵器の能力を測定",
       "link": "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
       "published": "2026-09-10T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041658+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662904+00:00",
       "translated": true
     },
     {
@@ -3039,7 +3039,7 @@
       "title_ja": "2026年9月9日連携最近のサイバーセキュリティインシデントの連携評価",
       "link": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
       "published": "2026-09-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041662+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662907+00:00",
       "translated": true
     },
     {
@@ -3052,7 +3052,7 @@
       "title_ja": "経済の将来のシナリオ",
       "link": "https://www.anthropic.com/institute/econ-scenarios",
       "published": "2026-09-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041667+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662911+00:00",
       "translated": true
     },
     {
@@ -3078,7 +3078,7 @@
       "title_ja": "2026年9月4日科学フェルマーの最後の定理の正規化",
       "link": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
       "published": "2026-09-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041671+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662914+00:00",
       "translated": true
     },
     {
@@ -3156,7 +3156,7 @@
       "title_ja": "2026年8月28日アライメント自動化された研究者は、アライメント不良を確実に軽減できます",
       "link": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
       "published": "2026-08-28T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041676+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662917+00:00",
       "translated": true
     },
     {
@@ -3208,7 +3208,7 @@
       "title_ja": "2026年8月26日社会的影響人々がクロードをどのように使用するかについての独立した研究を可能にする",
       "link": "https://www.anthropic.com/research/enabling-independent-research",
       "published": "2026-08-26T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041680+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662921+00:00",
       "translated": true
     },
     {
@@ -3416,7 +3416,7 @@
       "title_ja": "2026年8月18日科学クロードがどのようにタンパク質設計と分析化学を加速しているか",
       "link": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
       "published": "2026-08-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041685+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662924+00:00",
       "translated": true
     },
     {
@@ -3481,7 +3481,7 @@
       "title_ja": "2026年8月13日新興マルチエージェントシステムにおけるフロンティアレッドチームのパターンと問題点",
       "link": "https://www.anthropic.com/research/multiagent-systems",
       "published": "2026-08-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041690+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662928+00:00",
       "translated": true
     },
     {
@@ -3533,7 +3533,7 @@
       "title_ja": "2026年8月12日経済研究労働者再訓練プログラムに関するエビデンスのレビュー",
       "link": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
       "published": "2026-08-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041696+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662931+00:00",
       "translated": true
     },
     {
@@ -3572,7 +3572,7 @@
       "title_ja": "クロードの数学的能力についてもっと学ぶ",
       "link": "https://www.anthropic.com/research/riemann-zeta",
       "published": "2026-08-10T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041701+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662936+00:00",
       "translated": true
     },
     {
@@ -3715,7 +3715,7 @@
       "title_ja": "2026年7月28日フロンティアレッドチームClaudeと一緒に暗号の弱点を発見する",
       "link": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
       "published": "2026-07-28T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041705+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662940+00:00",
       "translated": true
     },
     {
@@ -3780,7 +3780,7 @@
       "title_ja": "2026年7月24日フロンティアレッドチームプロジェクトパイロット： AIはドローンを制御できますか？",
       "link": "https://www.anthropic.com/research/project-pilot",
       "published": "2026-07-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041710+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662943+00:00",
       "translated": true
     },
     {
@@ -4079,7 +4079,7 @@
       "title_ja": "2026年7月14日経済研究カナダがClaudeをどのように使用するか： Anthropic Economic Indexからの調査結果",
       "link": "https://www.anthropic.com/research/how-canada-uses-claude",
       "published": "2026-07-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041714+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662946+00:00",
       "translated": true
     },
     {
@@ -4092,7 +4092,7 @@
       "title_ja": "2026年7月13日モデルと言語にわたる社会的影響クロードの価値観",
       "link": "https://www.anthropic.com/research/claude-values-models-languages",
       "published": "2026-07-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041719+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662951+00:00",
       "translated": true
     },
     {
@@ -4183,7 +4183,7 @@
       "title_ja": "2026年7月9日Frontier Red TeamClaudeがロボット工学をプレイ",
       "link": "https://www.anthropic.com/research/claude-plays-robotics",
       "published": "2026-07-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041724+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662955+00:00",
       "translated": true
     },
     {
@@ -4222,7 +4222,7 @@
       "title_ja": "2026年7月8日AlignmentAn off switch for dual use knowledge in AI models",
       "link": "https://www.anthropic.com/research/off-switch-dual-use",
       "published": "2026-07-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041730+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662958+00:00",
       "translated": true
     },
     {
@@ -4300,7 +4300,7 @@
       "title_ja": "言語モデルのグローバルワークスペース",
       "link": "https://www.anthropic.com/research/global-workspace",
       "published": "2026-07-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041734+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662961+00:00",
       "translated": true
     },
     {
@@ -4430,7 +4430,7 @@
       "title_ja": "2026年6月26日経済研究Anthropic Economic Index report: Cadences",
       "link": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "published": "2026-06-26T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041739+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662965+00:00",
       "translated": true
     },
     {
@@ -4495,7 +4495,7 @@
       "title_ja": "2026年6月18日フロンティアレッドチームプロジェクトフェッチ：フェーズ2",
       "link": "https://www.anthropic.com/research/project-fetch-phase-two",
       "published": "2026-06-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041745+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662976+00:00",
       "translated": true
     },
     {
@@ -4547,7 +4547,7 @@
       "title_ja": "2026年6月17日経済研究エージェントコーディングと専門知識への持続的なリターン",
       "link": "https://www.anthropic.com/research/claude-code-expertise",
       "published": "2026-06-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041750+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662981+00:00",
       "translated": true
     },
     {
@@ -4729,7 +4729,7 @@
       "title_ja": "2026年6月8日生物学におけるエージェントの道を開く科学",
       "link": "https://www.anthropic.com/research/agents-in-biology",
       "published": "2026-06-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041759+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662988+00:00",
       "translated": true
     },
     {
@@ -4768,7 +4768,7 @@
       "title_ja": "2026年6月8日フロンティアレッドチームLLMがN - dayエクスプロイトに与える影響の測定",
       "link": "https://www.anthropic.com/research/n-days",
       "published": "2026-06-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041754+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662985+00:00",
       "translated": true
     },
     {
@@ -4807,7 +4807,7 @@
       "title_ja": "2026年6月5日クロードを化学者にする科学",
       "link": "https://www.anthropic.com/research/making-claude-a-chemist",
       "published": "2026-06-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041764+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662992+00:00",
       "translated": true
     },
     {
@@ -4898,7 +4898,7 @@
       "title_ja": "2026年6月3日フロンティアレッドチームマッピングAI対応サイバー脅威： LLM ATT&CKナビゲーターからの洞察",
       "link": "https://www.anthropic.com/research/attack-navigator",
       "published": "2026-06-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041768+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662995+00:00",
       "translated": true
     },
     {
@@ -4911,7 +4911,7 @@
       "title_ja": "AI対応のサイバー脅威の1年分をマッピングすることで学んだこと",
       "link": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
       "published": "2026-06-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041773+00:00",
+      "fetched_at": "2026-12-27T21:42:19.662999+00:00",
       "translated": true
     },
     {
@@ -5041,7 +5041,7 @@
       "title_ja": "2026年5月27日経済研究社会科学におけるコーディングエージェント",
       "link": "https://www.anthropic.com/research/coding-agents-social-sciences",
       "published": "2026-05-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041777+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663002+00:00",
       "translated": true
     },
     {
@@ -5119,7 +5119,7 @@
       "title_ja": "製品全体でクロードをどのように封じ込めるか",
       "link": "https://www.anthropic.com/research/how-we-contain-claude",
       "published": "2026-05-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960487+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600348+00:00",
       "translated": true
     },
     {
@@ -5145,7 +5145,7 @@
       "title_ja": "2026年5月22日お知らせProject Glasswing:初期アップデート",
       "link": "https://www.anthropic.com/research/glasswing-initial-update",
       "published": "2026-05-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041782+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663005+00:00",
       "translated": true
     },
     {
@@ -5158,7 +5158,7 @@
       "title_ja": "2026年5月22日フロンティアレッドチームLLMのエクスプロイト開発能力の測定",
       "link": "https://www.anthropic.com/research/exploit-evals",
       "published": "2026-05-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041787+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663009+00:00",
       "translated": true
     },
     {
@@ -5301,7 +5301,7 @@
       "title_ja": "2026年5月14日Policy 2028 ：グローバルAIリーダーシップの2つのシナリオ",
       "link": "https://www.anthropic.com/research/2028-ai-leadership",
       "published": "2026-05-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041793+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663013+00:00",
       "translated": true
     },
     {
@@ -5431,7 +5431,7 @@
       "title_ja": "2026年5月8日AlignmentTeaching Claude why",
       "link": "https://www.anthropic.com/research/teaching-claude-why",
       "published": "2026-05-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041798+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663018+00:00",
       "translated": true
     },
     {
@@ -5444,7 +5444,7 @@
       "title_ja": "2026年5月7日人類研究所の政策重点分野",
       "link": "https://www.anthropic.com/research/anthropic-institute-agenda",
       "published": "2026-05-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041812+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663029+00:00",
       "translated": true
     },
     {
@@ -5457,7 +5457,7 @@
       "title_ja": "自然言語オートエンコーダー：クロードの考えをテキストに変える",
       "link": "https://www.anthropic.com/research/natural-language-autoencoders",
       "published": "2026-05-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041802+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663022+00:00",
       "translated": true
     },
     {
@@ -5483,7 +5483,7 @@
       "title_ja": "2026年5月7日連携オープンソース連携ツールの寄付",
       "link": "https://www.anthropic.com/research/donating-open-source-petri",
       "published": "2026-05-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041807+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663025+00:00",
       "translated": true
     },
     {
@@ -5574,7 +5574,7 @@
       "title_ja": "2026年4月30日社会的影響クロードに個人的な指導を求める方法",
       "link": "https://www.anthropic.com/research/claude-personal-guidance",
       "published": "2026-04-30T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041816+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663032+00:00",
       "translated": true
     },
     {
@@ -5678,7 +5678,7 @@
       "title_ja": "2026年4月29日BioMysteryBenchによるClaudeのバイオインフォマティクス研究能力の評価",
       "link": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
       "published": "2026-04-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041821+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663036+00:00",
       "translated": true
     },
     {
@@ -5769,7 +5769,7 @@
       "title_ja": "最近のClaude Code品質レポートに関する最新情報",
       "link": "https://www.anthropic.com/research/april-23-postmortem",
       "published": "2026-04-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960492+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600352+00:00",
       "translated": true
     },
     {
@@ -5808,7 +5808,7 @@
       "title_ja": "2026年4月22日経済調査81,000人がAIの経済性について語ってくれたこと",
       "link": "https://www.anthropic.com/research/81k-economics",
       "published": "2026-04-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041830+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663043+00:00",
       "translated": true
     },
     {
@@ -5821,7 +5821,7 @@
       "title_ja": "2026年4月22日経済調査Anthropic Economic Index Surveyの発表",
       "link": "https://www.anthropic.com/research/economic-index-survey-announcement",
       "published": "2026-04-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041826+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663040+00:00",
       "translated": true
     },
     {
@@ -5951,7 +5951,7 @@
       "title_ja": "2026年4月14日連携自動連携研究者：大規模な言語モデルを使用してスケーラブルな監視を拡大する",
       "link": "https://www.anthropic.com/research/automated-alignment-researchers",
       "published": "2026-04-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041835+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663047+00:00",
       "translated": true
     },
     {
@@ -6029,7 +6029,7 @@
       "title_ja": "2026年4月9日PolicyTrustworthyエージェント実務",
       "link": "https://www.anthropic.com/research/trustworthy-agents",
       "published": "2026-04-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041842+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663052+00:00",
       "translated": true
     },
     {
@@ -6068,7 +6068,7 @@
       "title_ja": "マネージドエージェントのスケーリング：手から脳を切り離す",
       "link": "https://www.anthropic.com/research/managed-agents",
       "published": "2026-04-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960496+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600355+00:00",
       "translated": true
     },
     {
@@ -6133,7 +6133,7 @@
       "title_ja": "Claude Mythos Previewのサイバーセキュリティ機能の評価",
       "link": "https://www.anthropic.com/research/mythos-preview",
       "published": "2026-04-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041847+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663058+00:00",
       "translated": true
     },
     {
@@ -6159,7 +6159,7 @@
       "title_ja": "解釈可能性2026年4月2日大きな言語モデルにおける感情の概念とその機能すべての現代の言語モデルは、感情を持っているように振る舞うことがあります。これらの行動の背後にあるものは何ですか？当社の解釈可能性チームが調査します。",
       "link": "https://www.anthropic.com/research/emotion-concepts-function",
       "published": "2026-04-02T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041852+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663061+00:00",
       "translated": true
     },
     {
@@ -6198,7 +6198,7 @@
       "title_ja": "2026年3月31日経済研究オーストラリアがクロードをどのように使用するか：人類経済指数からの調査結果",
       "link": "https://www.anthropic.com/research/how-australia-uses-claude",
       "published": "2026-03-31T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041856+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663065+00:00",
       "translated": true
     },
     {
@@ -6224,7 +6224,7 @@
       "title_ja": "Claude Code自動モード：権限をスキップするより安全な方法",
       "link": "https://www.anthropic.com/research/claude-code-auto-mode",
       "published": "2026-03-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960501+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600359+00:00",
       "translated": true
     },
     {
@@ -6250,7 +6250,7 @@
       "title_ja": "長期的なアプリケーション開発のためのハーネス設計",
       "link": "https://www.anthropic.com/research/harness-design-long-running-apps",
       "published": "2026-03-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960506+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600362+00:00",
       "translated": true
     },
     {
@@ -6263,7 +6263,7 @@
       "title_ja": "2026年3月24日経済研究Anthropic Economic Index report: Learning curves",
       "link": "https://www.anthropic.com/research/economic-index-march-2026-report",
       "published": "2026-03-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041861+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663069+00:00",
       "translated": true
     },
     {
@@ -6302,7 +6302,7 @@
       "title_ja": "2026年3月23日ScienceVibe物理学： AI大学院生",
       "link": "https://www.anthropic.com/research/vibe-physics",
       "published": "2026-03-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041865+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663072+00:00",
       "translated": true
     },
     {
@@ -6315,7 +6315,7 @@
       "title_ja": "2026年3月23日サイエンスサイエンスコンピューティングのためのクロードロングランニング",
       "link": "https://www.anthropic.com/research/long-running-Claude",
       "published": "2026-03-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041870+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663076+00:00",
       "translated": true
     },
     {
@@ -6328,7 +6328,7 @@
       "title_ja": "2026年3月23日サイエンスサイエンスブログのご紹介",
       "link": "https://www.anthropic.com/research/introducing-anthropic-science",
       "published": "2026-03-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041875+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663080+00:00",
       "translated": true
     },
     {
@@ -6393,7 +6393,7 @@
       "title_ja": "AIのための「diff」ツール：新しいモデルでの行動の違いを見つける",
       "link": "https://www.anthropic.com/research/diff-tool",
       "published": "2026-03-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041880+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663084+00:00",
       "translated": true
     },
     {
@@ -6497,7 +6497,7 @@
       "title_ja": "Claude Opus 4.6のBrowseCompパフォーマンスにおける評価意識",
       "link": "https://www.anthropic.com/research/eval-awareness-browsecomp",
       "published": "2026-03-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960511+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600366+00:00",
       "translated": true
     },
     {
@@ -6510,7 +6510,7 @@
       "title_ja": "ClaudeのCVE -2026 -2796エクスプロイトのリバースエンジニアリング",
       "link": "https://www.anthropic.com/research/exploit",
       "published": "2026-03-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041887+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663087+00:00",
       "translated": true
     },
     {
@@ -6523,7 +6523,7 @@
       "title_ja": "Firefoxのセキュリティを向上させるためにMozillaと提携",
       "link": "https://www.anthropic.com/news/mozilla-firefox-security",
       "published": "2026-03-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041893+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663091+00:00",
       "translated": true
     },
     {
@@ -6562,7 +6562,7 @@
       "title_ja": "AIの労働市場への影響：新しい指標と初期の証拠",
       "link": "https://www.anthropic.com/research/labor-market-impacts",
       "published": "2026-03-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041898+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663096+00:00",
       "translated": true
     },
     {
@@ -6627,7 +6627,7 @@
       "title_ja": "クロード・オーパス3のモデル非推奨コミットメントの最新情報",
       "link": "https://www.anthropic.com/research/deprecation-updates-opus-3",
       "published": "2026-02-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041902+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663099+00:00",
       "translated": true
     },
     {
@@ -6705,7 +6705,7 @@
       "title_ja": "ペルソナ選択モデル",
       "link": "https://www.anthropic.com/research/persona-selection-model",
       "published": "2026-02-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041908+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663103+00:00",
       "translated": true
     },
     {
@@ -6718,7 +6718,7 @@
       "title_ja": "Anthropic Education Report ： AI Fluency Index",
       "link": "https://www.anthropic.com/research/AI-fluency-index",
       "published": "2026-02-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041913+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663107+00:00",
       "translated": true
     },
     {
@@ -6757,7 +6757,7 @@
       "title_ja": "実際にAIエージェントの自律性を測定する",
       "link": "https://www.anthropic.com/research/measuring-agent-autonomy",
       "published": "2026-02-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041917+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663110+00:00",
       "translated": true
     },
     {
@@ -6835,7 +6835,7 @@
       "title_ja": "インド国別概要：人類経済指数",
       "link": "https://www.anthropic.com/research/india-brief-economic-index",
       "published": "2026-02-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041923+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663114+00:00",
       "translated": true
     },
     {
@@ -6952,7 +6952,7 @@
       "title_ja": "並行したClaudesチームと一緒にCコンパイラを構築する",
       "link": "https://www.anthropic.com/research/building-c-compiler",
       "published": "2026-02-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960520+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600373+00:00",
       "translated": true
     },
     {
@@ -6965,7 +6965,7 @@
       "title_ja": "エージェントコーディングエヴァルにおけるインフラストラクチャーノイズの定量化",
       "link": "https://www.anthropic.com/research/infrastructure-noise",
       "published": "2026-02-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960515+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600369+00:00",
       "translated": true
     },
     {
@@ -6991,7 +6991,7 @@
       "title_ja": "LLMが発見された0日間のリスクの高まりを評価し、軽減する",
       "link": "https://www.anthropic.com/research/zero-days",
       "published": "2026-02-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041928+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663117+00:00",
       "translated": true
     },
     {
@@ -7082,7 +7082,7 @@
       "title_ja": "AI支援がコーディングスキルの形成に与える影響",
       "link": "https://www.anthropic.com/research/AI-assistance-coding-skills",
       "published": "2026-01-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041933+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663120+00:00",
       "translated": true
     },
     {
@@ -7134,7 +7134,7 @@
       "title_ja": "現実世界でのAIの使用における権限剥奪パターン",
       "link": "https://www.anthropic.com/research/disempowerment-patterns",
       "published": "2026-01-28T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041938+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663124+00:00",
       "translated": true
     },
     {
@@ -7225,7 +7225,7 @@
       "title_ja": "クロードの新憲法",
       "link": "https://www.anthropic.com/news/claude-new-constitution",
       "published": "2026-01-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041945+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663127+00:00",
       "translated": true
     },
     {
@@ -7264,7 +7264,7 @@
       "title_ja": "AI耐性技術評価の設計",
       "link": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
       "published": "2026-01-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960525+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600376+00:00",
       "translated": true
     },
     {
@@ -7290,7 +7290,7 @@
       "title_ja": "アシスタント軸：大規模言語モデルの特性の配置と安定化",
       "link": "https://www.anthropic.com/research/assistant-axis",
       "published": "2026-01-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041950+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663133+00:00",
       "translated": true
     },
     {
@@ -7316,7 +7316,7 @@
       "title_ja": "AIモデルは、現実的なサイバーレンジの脆弱性を見つけて悪用する能力を高めています",
       "link": "https://www.anthropic.com/research/cyber-toolkits-update",
       "published": "2026-01-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041954+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663136+00:00",
       "translated": true
     },
     {
@@ -7342,7 +7342,7 @@
       "title_ja": "人類経済指数： AIの使用を理解するための新しい構成要素",
       "link": "https://www.anthropic.com/research/economic-index-primitives",
       "published": "2026-01-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041960+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663140+00:00",
       "translated": true
     },
     {
@@ -7355,7 +7355,7 @@
       "title_ja": "Anthropic Economic Indexレポート：経済プリミティブ",
       "link": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
       "published": "2026-01-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041966+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663144+00:00",
       "translated": true
     },
     {
@@ -7368,7 +7368,7 @@
       "title_ja": "クロードとプロパティベースのテストでPythonエコシステム全体のバグを見つける",
       "link": "https://www.anthropic.com/research/property-based-testing",
       "published": "2026-01-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041970+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663147+00:00",
       "translated": true
     },
     {
@@ -7407,7 +7407,7 @@
       "title_ja": "AIエージェントのためのエヴァルの謎を解く",
       "link": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
       "published": "2026-01-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960529+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600379+00:00",
       "translated": true
     },
     {
@@ -7420,7 +7420,7 @@
       "title_ja": "次世代の憲法上の分類子：普遍的な脱獄に対するより効率的な保護",
       "link": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
       "published": "2026-01-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041975+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663153+00:00",
       "translated": true
     },
     {
@@ -7446,7 +7446,7 @@
       "title_ja": "重要なインフラストラクチャを守るためのAIの実験",
       "link": "https://www.anthropic.com/research/critical-infrastructure-defense",
       "published": "2026-01-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041980+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663156+00:00",
       "translated": true
     },
     {
@@ -7485,7 +7485,7 @@
       "title_ja": "Bloomのご紹介：行動評価を自動化するオープンソースツール",
       "link": "https://www.anthropic.com/research/bloom",
       "published": "2025-12-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041984+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663160+00:00",
       "translated": true
     },
     {
@@ -7524,7 +7524,7 @@
       "title_ja": "PolicyDec 18, 2025 Project Vend: Phase two 6月に、サンフランシスコのオフィスのランチルームに、AIの店主が運営する小さな店舗を設立したことを明らかにしました。これは、複雑で現実世界のタスクでAIがどれだけうまく機能できるかを探求する自由形式の実験であるProject Vendの一部でした。私たちが前回書いてから、クロードのビジネスはどうなっていますか？",
       "link": "https://www.anthropic.com/research/project-vend-2",
       "published": "2025-12-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041989+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663163+00:00",
       "translated": true
     },
     {
@@ -7641,7 +7641,7 @@
       "title_ja": "Anthropic Interviewerのご紹介： 1,250人のプロフェッショナルがAIとの連携について教えてくれたこと",
       "link": "https://www.anthropic.com/research/anthropic-interviewer",
       "published": "2025-12-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.041996+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663167+00:00",
       "translated": true
     },
     {
@@ -7693,7 +7693,7 @@
       "title_ja": "人工知能がAnthropicでどのように仕事を変革しているか",
       "link": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
       "published": "2025-12-02T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042000+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663172+00:00",
       "translated": true
     },
     {
@@ -7719,7 +7719,7 @@
       "title_ja": "AIエージェントがブロックチェーンのスマートコントラクトエクスプロイトで460万$を発見",
       "link": "https://www.anthropic.com/research/smart-contracts",
       "published": "2025-12-01T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042005+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663175+00:00",
       "translated": true
     },
     {
@@ -7732,7 +7732,7 @@
       "title_ja": "長時間作動する薬剤のための効果的なハーネス",
       "link": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
       "published": "2025-11-26T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960534+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600383+00:00",
       "translated": true
     },
     {
@@ -7758,7 +7758,7 @@
       "title_ja": "クロードの会話からのAI生産性向上の推定",
       "link": "https://www.anthropic.com/research/estimating-productivity-gains",
       "published": "2025-11-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042009+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663179+00:00",
       "translated": true
     },
     {
@@ -7784,7 +7784,7 @@
       "title_ja": "Claude開発者プラットフォームでの高度なツール使用のご紹介",
       "link": "https://www.anthropic.com/research/advanced-tool-use",
       "published": "2025-11-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960538+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600387+00:00",
       "translated": true
     },
     {
@@ -7797,7 +7797,7 @@
       "title_ja": "ブラウザ使用中のプロンプトインジェクションのリスクの軽減",
       "link": "https://www.anthropic.com/research/prompt-injection-defenses",
       "published": "2025-11-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042014+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663182+00:00",
       "translated": true
     },
     {
@@ -7810,7 +7810,7 @@
       "title_ja": "ショートカットからサボタージュへ：報酬ハッキングによる自然な出現ミスアライメント",
       "link": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
       "published": "2025-11-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042019+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663186+00:00",
       "translated": true
     },
     {
@@ -7992,7 +7992,7 @@
       "title_ja": "プロジェクトフェッチ：クロードはロボット犬を訓練できますか？",
       "link": "https://www.anthropic.com/research/project-fetch-robot-dog",
       "published": "2025-11-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042024+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663189+00:00",
       "translated": true
     },
     {
@@ -8070,7 +8070,7 @@
       "title_ja": "MCPによるコード実行：より効率的なエージェントの構築",
       "link": "https://www.anthropic.com/research/code-execution-with-mcp",
       "published": "2025-11-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960543+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600390+00:00",
       "translated": true
     },
     {
@@ -8083,7 +8083,7 @@
       "title_ja": "モデルの廃止と保存に関するコミットメント",
       "link": "https://www.anthropic.com/research/deprecation-commitments",
       "published": "2025-11-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042028+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663193+00:00",
       "translated": true
     },
     {
@@ -8187,7 +8187,7 @@
       "title_ja": "大規模な言語モデルにおける内省の兆候",
       "link": "https://www.anthropic.com/research/introspection",
       "published": "2025-10-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042033+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663196+00:00",
       "translated": true
     },
     {
@@ -8291,7 +8291,7 @@
       "title_ja": "許可プロンプトを超えて： Claude Codeをより安全で自律的にする",
       "link": "https://www.anthropic.com/research/claude-code-sandboxing",
       "published": "2025-10-20T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960548+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600393+00:00",
       "translated": true
     },
     {
@@ -8317,7 +8317,7 @@
       "title_ja": "エージェントスキルで現実世界のエージェントを装備",
       "link": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
       "published": "2025-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960552+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600397+00:00",
       "translated": true
     },
     {
@@ -8408,7 +8408,7 @@
       "title_ja": "AIの経済的影響への準備：政策対応の探求",
       "link": "https://www.anthropic.com/research/economic-policy-responses",
       "published": "2025-10-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042038+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663200+00:00",
       "translated": true
     },
     {
@@ -8447,7 +8447,7 @@
       "title_ja": "少量のサンプルは、あらゆるサイズのLLMに毒を与える可能性があります",
       "link": "https://www.anthropic.com/research/small-samples-poison",
       "published": "2025-10-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042045+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663204+00:00",
       "translated": true
     },
     {
@@ -8525,7 +8525,7 @@
       "title_ja": "Petri ： AIの安全性研究を加速するオープンソースの監査ツール",
       "link": "https://www.anthropic.com/research/petri-open-source-auditing",
       "published": "2025-10-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042050+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663209+00:00",
       "translated": true
     },
     {
@@ -8538,7 +8538,7 @@
       "title_ja": "サイバーディフェンダーのためのAIの構築",
       "link": "https://www.anthropic.com/research/building-ai-cyber-defenders",
       "published": "2025-10-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042055+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663212+00:00",
       "translated": true
     },
     {
@@ -8603,7 +8603,7 @@
       "title_ja": "AIエージェントのための効果的なコンテキストエンジニアリング",
       "link": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
       "published": "2025-09-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960557+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600400+00:00",
       "translated": true
     },
     {
@@ -8668,7 +8668,7 @@
       "title_ja": "最近の3つの問題のポストモーテム",
       "link": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
       "published": "2025-09-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960561+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600404+00:00",
       "translated": true
     },
     {
@@ -8694,7 +8694,7 @@
       "title_ja": "人類経済指数：米国および世界経済におけるAIの役割を追跡",
       "link": "https://www.anthropic.com/research/economic-index-geography",
       "published": "2025-09-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042060+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663216+00:00",
       "translated": true
     },
     {
@@ -8707,7 +8707,7 @@
       "title_ja": "Anthropic Economic Indexレポート：不均一な地理的および企業のAI採用",
       "link": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
       "published": "2025-09-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042067+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663219+00:00",
       "translated": true
     },
     {
@@ -8733,7 +8733,7 @@
       "title_ja": "エージェントのための効果的なツールを書く—エージェントと一緒に",
       "link": "https://www.anthropic.com/research/writing-tools-for-agents",
       "published": "2025-09-11T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960565+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600407+00:00",
       "translated": true
     },
     {
@@ -8785,7 +8785,7 @@
       "title_ja": "バイオリスクの潜在的な原因としてLLMを真剣に受け止めるのはなぜですか？",
       "link": "https://www.anthropic.com/research/biorisk",
       "published": "2025-09-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042072+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663222+00:00",
       "translated": true
     },
     {
@@ -8889,7 +8889,7 @@
       "title_ja": "Anthropic Education Report ：教育者がClaudeをどのように使用するか",
       "link": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
       "published": "2025-08-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042077+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663227+00:00",
       "translated": true
     },
     {
@@ -8941,7 +8941,7 @@
       "title_ja": "AIのための核保障措置の開発",
       "link": "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
       "published": "2025-08-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042082+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663231+00:00",
       "translated": true
     },
     {
@@ -8954,7 +8954,7 @@
       "title_ja": "官民パートナーシップを通じたAIの核保障措置の開発",
       "link": "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
       "published": "2025-08-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042087+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663234+00:00",
       "translated": true
     },
     {
@@ -9006,7 +9006,7 @@
       "title_ja": "Claude Opus 4と4.1は、まれな会話のサブセットを終了できるようになりました",
       "link": "https://www.anthropic.com/research/end-subset-conversations",
       "published": "2025-08-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042092+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663238+00:00",
       "translated": true
     },
     {
@@ -9071,7 +9071,7 @@
       "title_ja": "クロードは（いくつかの）サイバーコンペティションで人間と競争している",
       "link": "https://www.anthropic.com/research/cyber-competitions",
       "published": "2025-08-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042098+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663241+00:00",
       "translated": true
     },
     {
@@ -9149,7 +9149,7 @@
       "title_ja": "ペルソナベクター：言語モデルにおける性格特性のモニタリングと制御",
       "link": "https://www.anthropic.com/research/persona-vectors",
       "published": "2025-08-01T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042103+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663246+00:00",
       "translated": true
     },
     {
@@ -9292,7 +9292,7 @@
       "title_ja": "クロードの詳細なサイバー評価4",
       "link": "https://www.anthropic.com/research/claude-4-cyber",
       "published": "2025-07-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042108+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663252+00:00",
       "translated": true
     },
     {
@@ -9396,7 +9396,7 @@
       "title_ja": "プロジェクト・ヴェンド：クロードは小さな店を経営できますか？ （そして、なぜそれが重要なのでしょうか？ ）",
       "link": "https://www.anthropic.com/research/project-vend-1",
       "published": "2025-06-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042112+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663255+00:00",
       "translated": true
     },
     {
@@ -9409,7 +9409,7 @@
       "title_ja": "サポート、アドバイス、仲間作りのためにクロードをどのように使うか",
       "link": "https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship",
       "published": "2025-06-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042117+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663259+00:00",
       "translated": true
     },
     {
@@ -9422,7 +9422,7 @@
       "title_ja": "デスクトップ拡張機能： Claude Desktop用のワンクリックMCPサーバーインストール",
       "link": "https://www.anthropic.com/research/desktop-extensions",
       "published": "2025-06-26T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960570+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600410+00:00",
       "translated": true
     },
     {
@@ -9461,7 +9461,7 @@
       "title_ja": "エージェントのミスアライメント： LLMが内部の脅威になる方法",
       "link": "https://www.anthropic.com/research/agentic-misalignment",
       "published": "2025-06-20T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042122+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663262+00:00",
       "translated": true
     },
     {
@@ -9487,7 +9487,7 @@
       "title_ja": "信頼できる仮想マシンを介した機密推論",
       "link": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
       "published": "2025-06-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042126+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663266+00:00",
       "translated": true
     },
     {
@@ -9500,7 +9500,7 @@
       "title_ja": "信頼できる仮想マシンを介した機密推論",
       "link": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
       "published": "2025-06-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960574+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600414+00:00",
       "translated": true
     },
     {
@@ -9513,7 +9513,7 @@
       "title_ja": "SHADE - ARENA ： LLMエージェントにおけるサボタージュとモニタリングの評価",
       "link": "https://www.anthropic.com/research/shade-arena-sabotage-monitoring",
       "published": "2025-06-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042131+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663269+00:00",
       "translated": true
     },
     {
@@ -9526,7 +9526,7 @@
       "title_ja": "マルチエージェントリサーチシステムの構築方法",
       "link": "https://www.anthropic.com/research/multi-agent-research-system",
       "published": "2025-06-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960579+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600417+00:00",
       "translated": true
     },
     {
@@ -9539,7 +9539,7 @@
       "title_ja": "サイバーツールキットを備えたLLMは、ビジネス規模のコンピュータネットワークで多段階のサイバーオペレーションを行うことができます",
       "link": "https://www.anthropic.com/research/cyber-toolkits",
       "published": "2025-06-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042135+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663272+00:00",
       "translated": true
     },
     {
@@ -9591,7 +9591,7 @@
       "title_ja": "オープンソースサーキットトレースツール",
       "link": "https://www.anthropic.com/research/open-source-circuit-tracing",
       "published": "2025-05-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042140+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663276+00:00",
       "translated": true
     },
     {
@@ -9734,7 +9734,7 @@
       "title_ja": "人類経済指数： AIがソフトウェア開発に与える影響",
       "link": "https://www.anthropic.com/research/impact-software-development",
       "published": "2025-04-28T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042146+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663279+00:00",
       "translated": true
     },
     {
@@ -9747,7 +9747,7 @@
       "title_ja": "モデル福祉の探求",
       "link": "https://www.anthropic.com/research/exploring-model-welfare",
       "published": "2025-04-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042151+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663284+00:00",
       "translated": true
     },
     {
@@ -9786,7 +9786,7 @@
       "title_ja": "野生の価値観：現実世界の言語モデルの相互作用における価値観の発見と分析",
       "link": "https://www.anthropic.com/research/values-wild",
       "published": "2025-04-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042155+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663287+00:00",
       "translated": true
     },
     {
@@ -9799,7 +9799,7 @@
       "title_ja": "クロードコード：エージェントコーディングのベストプラクティス",
       "link": "https://www.anthropic.com/research/claude-code-best-practices",
       "published": "2025-04-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960583+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600421+00:00",
       "translated": true
     },
     {
@@ -9864,7 +9864,7 @@
       "title_ja": "Anthropic Education Report ：大学生がClaudeをどのように使用するか",
       "link": "https://www.anthropic.com/news/anthropic-education-report-how-university-students-use-claude",
       "published": "2025-04-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042160+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663291+00:00",
       "translated": true
     },
     {
@@ -9890,7 +9890,7 @@
       "title_ja": "推論モデルは常に考えていることを言っているわけではありません",
       "link": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
       "published": "2025-04-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042165+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663294+00:00",
       "translated": true
     },
     {
@@ -9942,7 +9942,7 @@
       "title_ja": "大規模な言語モデルの思考をたどる",
       "link": "https://www.anthropic.com/research/tracing-thoughts-language-model",
       "published": "2025-03-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042170+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663298+00:00",
       "translated": true
     },
     {
@@ -9955,7 +9955,7 @@
       "title_ja": "人類経済指数：クロード3.7ソネットからの洞察",
       "link": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
       "published": "2025-03-27T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042175+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663301+00:00",
       "translated": true
     },
     {
@@ -9968,7 +9968,7 @@
       "title_ja": "The \\\"think\\\" tool: Enabling Claude to stop and think in complex tool use situations",
       "link": "https://www.anthropic.com/research/claude-think-tool",
       "published": "2025-03-20T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960587+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600425+00:00",
       "translated": true
     },
     {
@@ -10033,7 +10033,7 @@
       "title_ja": "隠された目的のための言語モデルの監査",
       "link": "https://www.anthropic.com/research/auditing-hidden-objectives",
       "published": "2025-03-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042179+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663305+00:00",
       "translated": true
     },
     {
@@ -10124,7 +10124,7 @@
       "title_ja": "まれな言語モデルの動作の予測",
       "link": "https://www.anthropic.com/research/forecasting-rare-behaviors",
       "published": "2025-02-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042184+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663308+00:00",
       "translated": true
     },
     {
@@ -10163,7 +10163,7 @@
       "title_ja": "クロスコーダーモデルの差異に関する洞察",
       "link": "https://www.anthropic.com/research/crosscoder-model-diffing",
       "published": "2025-02-20T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042188+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663311+00:00",
       "translated": true
     },
     {
@@ -10215,7 +10215,7 @@
       "title_ja": "人類経済指数",
       "link": "https://www.anthropic.com/research/the-anthropic-economic-index",
       "published": "2025-02-10T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042195+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663315+00:00",
       "translated": true
     },
     {
@@ -10241,7 +10241,7 @@
       "title_ja": "AlignmentFeb 3, 2025Constitutional Classifiers: Defending against universal jailbreaksThese classifiers filter the overwhelming majority of jailbreaks while maintaining practical deployment. A prototype withstood over 3,000 hours of red teaming with no universal jailbreak discovered.",
       "link": "https://www.anthropic.com/research/constitutional-classifiers",
       "published": "2025-02-03T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042200+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663320+00:00",
       "translated": true
     },
     {
@@ -10267,7 +10267,7 @@
       "title_ja": "Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet",
       "link": "https://www.anthropic.com/engineering/swe-bench-sonnet",
       "published": "2025-01-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960592+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600428+00:00",
       "translated": true
     },
     {
@@ -10280,7 +10280,7 @@
       "title_ja": "Building effective agents",
       "link": "https://www.anthropic.com/engineering/building-effective-agents",
       "published": "2024-12-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960596+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600432+00:00",
       "translated": true
     },
     {
@@ -10293,7 +10293,7 @@
       "title_ja": "効果的なエージェントの構築",
       "link": "https://www.anthropic.com/research/building-effective-agents",
       "published": "2024-12-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042204+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663323+00:00",
       "translated": true
     },
     {
@@ -10306,7 +10306,7 @@
       "title_ja": "大規模言語モデルでのアライメント偽造",
       "link": "https://www.anthropic.com/research/alignment-faking",
       "published": "2024-12-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042209+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663327+00:00",
       "translated": true
     },
     {
@@ -10332,7 +10332,7 @@
       "title_ja": "Clio ：現実世界のAI使用に関するプライバシー保護のためのシステム",
       "link": "https://www.anthropic.com/research/clio",
       "published": "2024-12-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042214+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663330+00:00",
       "translated": true
     },
     {
@@ -10384,7 +10384,7 @@
       "title_ja": "モデル評価への統計的アプローチ",
       "link": "https://www.anthropic.com/research/statistical-approach-to-model-evals",
       "published": "2024-11-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042218+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663333+00:00",
       "translated": true
     },
     {
@@ -10410,7 +10410,7 @@
       "title_ja": "クロード3.5ソネットで検証されたSWEベンチの基準を引き上げる",
       "link": "https://www.anthropic.com/research/swe-bench-sonnet",
       "published": "2024-10-30T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042223+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663337+00:00",
       "translated": true
     },
     {
@@ -10436,7 +10436,7 @@
       "title_ja": "機能ステアリングの評価：社会的偏見を軽減するためのケーススタディ",
       "link": "https://www.anthropic.com/research/evaluating-feature-steering",
       "published": "2024-10-25T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042228+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663342+00:00",
       "translated": true
     },
     {
@@ -10488,7 +10488,7 @@
       "title_ja": "コンピューター使用モデルの開発",
       "link": "https://www.anthropic.com/news/developing-computer-use",
       "published": "2024-10-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042233+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663345+00:00",
       "translated": true
     },
     {
@@ -10501,7 +10501,7 @@
       "title_ja": "フロンティアモデルのサボタージュ評価",
       "link": "https://www.anthropic.com/research/sabotage-evaluations",
       "published": "2024-10-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042238+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663349+00:00",
       "translated": true
     },
     {
@@ -10514,7 +10514,7 @@
       "title_ja": "分類子としての辞書学習機能の使用",
       "link": "https://www.anthropic.com/research/features-as-classifiers",
       "published": "2024-10-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042245+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663352+00:00",
       "translated": true
     },
     {
@@ -10579,7 +10579,7 @@
       "title_ja": "回路のアップデート– 2024年9月",
       "link": "https://www.anthropic.com/research/circuits-updates-sept-2024",
       "published": "2024-10-01T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042250+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663357+00:00",
       "translated": true
     },
     {
@@ -10605,7 +10605,7 @@
       "title_ja": "Introducing Contextual Retrieval",
       "link": "https://www.anthropic.com/engineering/contextual-retrieval",
       "published": "2024-09-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:47.960601+00:00",
+      "fetched_at": "2026-12-27T21:42:19.600435+00:00",
       "translated": true
     },
     {
@@ -10644,7 +10644,7 @@
       "title_ja": "回路のアップデート– 2024年8月",
       "link": "https://www.anthropic.com/research/circuits-updates-august-2024",
       "published": "2024-09-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042254+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663360+00:00",
       "translated": true
     },
     {
@@ -10735,7 +10735,7 @@
       "title_ja": "回路のアップデート– 2024年7月",
       "link": "https://www.anthropic.com/research/circuits-updates-july-2024",
       "published": "2024-07-31T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042259+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663364+00:00",
       "translated": true
     },
     {
@@ -10826,7 +10826,7 @@
       "title_ja": "回路の更新– 2024年6月",
       "link": "https://www.anthropic.com/research/circuits-updates-june-2024",
       "published": "2024-06-28T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042276+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663367+00:00",
       "translated": true
     },
     {
@@ -10878,7 +10878,7 @@
       "title_ja": "詐欺から策略へ：言語モデルにおける報酬改ざんの調査",
       "link": "https://www.anthropic.com/research/reward-tampering",
       "published": "2024-06-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042281+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663372+00:00",
       "translated": true
     },
     {
@@ -10891,7 +10891,7 @@
       "title_ja": "解釈可能性をスケーリングするためのエンジニアリング上の課題",
       "link": "https://www.anthropic.com/research/engineering-challenges-interpretability",
       "published": "2024-06-13T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042286+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663376+00:00",
       "translated": true
     },
     {
@@ -10917,7 +10917,7 @@
       "title_ja": "クロードのキャラクター",
       "link": "https://www.anthropic.com/research/claude-character",
       "published": "2024-06-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042290+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663379+00:00",
       "translated": true
     },
     {
@@ -10943,7 +10943,7 @@
       "title_ja": "選挙関連のリスクのテストと軽減",
       "link": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
       "published": "2024-06-06T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042295+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663383+00:00",
       "translated": true
     },
     {
@@ -11021,7 +11021,7 @@
       "title_ja": "大規模な言語モデルのマインドをマッピングする",
       "link": "https://www.anthropic.com/research/mapping-mind-language-model",
       "published": "2024-05-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042300+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663386+00:00",
       "translated": true
     },
     {
@@ -11125,7 +11125,7 @@
       "title_ja": "回路のアップデート– 2024年4月",
       "link": "https://www.anthropic.com/research/circuits-updates-april-2024",
       "published": "2024-04-26T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042307+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663390+00:00",
       "translated": true
     },
     {
@@ -11151,7 +11151,7 @@
       "title_ja": "シンプルなプローブはスリーパーエージェントをキャッチできます",
       "link": "https://www.anthropic.com/research/probes-catch-sleeper-agents",
       "published": "2024-04-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042311+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663395+00:00",
       "translated": true
     },
     {
@@ -11164,7 +11164,7 @@
       "title_ja": "言語モデルの説得力の測定",
       "link": "https://www.anthropic.com/research/measuring-model-persuasiveness",
       "published": "2024-04-09T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042316+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663398+00:00",
       "translated": true
     },
     {
@@ -11177,7 +11177,7 @@
       "title_ja": "複数発の脱獄",
       "link": "https://www.anthropic.com/research/many-shot-jailbreaking",
       "published": "2024-04-02T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042320+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663402+00:00",
       "translated": true
     },
     {
@@ -11242,7 +11242,7 @@
       "title_ja": "定性研究に関する考察",
       "link": "https://www.anthropic.com/research/transformer-circuits",
       "published": "2024-03-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042325+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663405+00:00",
       "translated": true
     },
     {
@@ -11294,7 +11294,7 @@
       "title_ja": "Sleeperエージェント：安全トレーニングを通じて持続する欺瞞的なLLMのトレーニング",
       "link": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
       "published": "2024-01-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042330+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663409+00:00",
       "translated": true
     },
     {
@@ -11320,7 +11320,7 @@
       "title_ja": "言語モデルの決定における差別の評価と軽減",
       "link": "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions",
       "published": "2023-12-07T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042335+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663412+00:00",
       "translated": true
     },
     {
@@ -11385,7 +11385,7 @@
       "title_ja": "憲法上のAIのための具体的な原則と一般的な原則",
       "link": "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
       "published": "2023-10-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042340+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663416+00:00",
       "translated": true
     },
     {
@@ -11398,7 +11398,7 @@
       "title_ja": "言語モデルにおけるサイコファンシーの理解に向けて",
       "link": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
       "published": "2023-10-23T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042344+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663419+00:00",
       "translated": true
     },
     {
@@ -11411,7 +11411,7 @@
       "title_ja": "集合的な憲法上のAI ：言語モデルとパブリックインプットの整合",
       "link": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
       "published": "2023-10-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042349+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663423+00:00",
       "translated": true
     },
     {
@@ -11450,7 +11450,7 @@
       "title_ja": "モノセマンティックに向けて：辞書学習による言語モデルの分解",
       "link": "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
       "published": "2023-10-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042356+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663427+00:00",
       "translated": true
     },
     {
@@ -11463,7 +11463,7 @@
       "title_ja": "言語モデルを理解可能なコンポーネントに分解する",
       "link": "https://www.anthropic.com/research/decomposing-language-models-into-understandable-components",
       "published": "2023-10-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042360+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663432+00:00",
       "translated": true
     },
     {
@@ -11476,7 +11476,7 @@
       "title_ja": "AIシステムの評価における課題",
       "link": "https://www.anthropic.com/research/evaluating-ai-systems",
       "published": "2023-10-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042365+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663437+00:00",
       "translated": true
     },
     {
@@ -11619,7 +11619,7 @@
       "title_ja": "影響関数による大規模言語モデルの一般化の研究",
       "link": "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions",
       "published": "2023-08-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042369+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663441+00:00",
       "translated": true
     },
     {
@@ -11632,7 +11632,7 @@
       "title_ja": "トレーニングデータへのモデル出力のトレース",
       "link": "https://www.anthropic.com/research/influence-functions",
       "published": "2023-08-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042374+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663444+00:00",
       "translated": true
     },
     {
@@ -11671,7 +11671,7 @@
       "title_ja": "質問分解はモデル生成推論の忠実度を向上させる",
       "link": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
       "published": "2023-07-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042379+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663448+00:00",
       "translated": true
     },
     {
@@ -11684,7 +11684,7 @@
       "title_ja": "思考連鎖の推論における忠実さの測定",
       "link": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
       "published": "2023-07-18T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042383+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663452+00:00",
       "translated": true
     },
     {
@@ -11710,7 +11710,7 @@
       "title_ja": "言語モデルにおける主観的なグローバルな意見の表現の測定に向けて",
       "link": "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models",
       "published": "2023-06-29T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042388+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663455+00:00",
       "translated": true
     },
     {
@@ -11749,7 +11749,7 @@
       "title_ja": "解釈可能性の夢",
       "link": "https://www.anthropic.com/research/interpretability-dreams",
       "published": "2023-05-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042393+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663459+00:00",
       "translated": true
     },
     {
@@ -11762,7 +11762,7 @@
       "title_ja": "回路の更新— 2023年5月",
       "link": "https://www.anthropic.com/research/circuits-updates-may-2023",
       "published": "2023-05-24T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042397+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663462+00:00",
       "translated": true
     },
     {
@@ -11827,7 +11827,7 @@
       "title_ja": "分散表現：組成と重ね合わせ",
       "link": "https://www.anthropic.com/research/distributed-representations-composition-superposition",
       "published": "2023-05-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042404+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663466+00:00",
       "translated": true
     },
     {
@@ -11866,7 +11866,7 @@
       "title_ja": "変圧器残差ストリーム内の特権ベース",
       "link": "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream",
       "published": "2023-03-16T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042408+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663473+00:00",
       "translated": true
     },
     {
@@ -11918,7 +11918,7 @@
       "title_ja": "大規模言語モデルにおける道徳的自己修正の能力",
       "link": "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
       "published": "2023-02-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042415+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663476+00:00",
       "translated": true
     },
     {
@@ -11944,7 +11944,7 @@
       "title_ja": "重ね合わせ、記憶、二重降下",
       "link": "https://www.anthropic.com/research/superposition-memorization-and-double-descent",
       "published": "2023-01-05T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042419+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663480+00:00",
       "translated": true
     },
     {
@@ -11957,7 +11957,7 @@
       "title_ja": "モデルで書かれた評価で言語モデルの行動を発見する",
       "link": "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations",
       "published": "2022-12-19T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042424+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663484+00:00",
       "translated": true
     },
     {
@@ -11970,7 +11970,7 @@
       "title_ja": "憲法上のAI ： AIフィードバックからの無害性",
       "link": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback",
       "published": "2022-12-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042428+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663487+00:00",
       "translated": true
     },
     {
@@ -11983,7 +11983,7 @@
       "title_ja": "大規模言語モデルのスケーラブルな監視の進捗状況の測定",
       "link": "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models",
       "published": "2022-11-04T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042433+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663491+00:00",
       "translated": true
     },
     {
@@ -11996,7 +11996,7 @@
       "title_ja": "重ね合わせのおもちゃモデル",
       "link": "https://www.anthropic.com/research/toy-models-of-superposition",
       "published": "2022-09-14T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042437+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663494+00:00",
       "translated": true
     },
     {
@@ -12009,7 +12009,7 @@
       "title_ja": "害を減らすためのレッドチーミング言語モデル：方法、スケーリング行動、および学んだ教訓",
       "link": "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned",
       "published": "2022-08-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042444+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663497+00:00",
       "translated": true
     },
     {
@@ -12022,7 +12022,7 @@
       "title_ja": "言語モデル（主に）は自分が知っていることを知っている",
       "link": "https://www.anthropic.com/research/language-models-mostly-know-what-they-know",
       "published": "2022-07-11T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042448+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663501+00:00",
       "translated": true
     },
     {
@@ -12035,7 +12035,7 @@
       "title_ja": "Softmaxリニアユニット",
       "link": "https://www.anthropic.com/research/softmax-linear-units",
       "published": "2022-06-17T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042455+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663505+00:00",
       "translated": true
     },
     {
@@ -12048,7 +12048,7 @@
       "title_ja": "繰り返しデータからの学習のスケーリング法則と解釈可能性",
       "link": "https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data",
       "published": "2022-05-21T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042460+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663513+00:00",
       "translated": true
     },
     {
@@ -12074,7 +12074,7 @@
       "title_ja": "人間のフィードバックから強化学習を行う、役に立つ無害なアシスタントのトレーニング",
       "link": "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback",
       "published": "2022-04-12T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042464+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663516+00:00",
       "translated": true
     },
     {
@@ -12087,7 +12087,7 @@
       "title_ja": "コンテキスト内学習と導入ヘッド",
       "link": "https://www.anthropic.com/research/in-context-learning-and-induction-heads",
       "published": "2022-03-08T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042469+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663520+00:00",
       "translated": true
     },
     {
@@ -12100,7 +12100,7 @@
       "title_ja": "大規模な生成モデルにおける予測可能性と驚き",
       "link": "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models",
       "published": "2022-02-15T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042474+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663523+00:00",
       "translated": true
     },
     {
@@ -12113,7 +12113,7 @@
       "title_ja": "変圧器回路の数学的枠組み",
       "link": "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
       "published": "2021-12-22T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042478+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663527+00:00",
       "translated": true
     },
     {
@@ -12126,7 +12126,7 @@
       "title_ja": "アライメントのためのラボとしての一般言語アシスタント",
       "link": "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment",
       "published": "2021-12-01T00:00:00+00:00",
-      "fetched_at": "2026-12-27T12:22:48.042482+00:00",
+      "fetched_at": "2026-12-27T21:42:19.663531+00:00",
       "translated": true
     },
     {
@@ -12793,7 +12793,7 @@
       "translated": true
     }
   ],
-  "updated_at": "2026-12-27T12:22:48.299198+00:00",
+  "updated_at": "2026-12-27T21:42:19.809239+00:00",
   "source_count": 5,
   "item_count": 984
 }
